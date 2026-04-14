@@ -1,0 +1,18 @@
+{
+	"nodes":[
+		{"id":"67448fde8ef18d28","type":"file","file":"Client.md","x":-2720,"y":-1340,"width":220,"height":500,"color":"6"},
+		{"id":"9579239488ac3658","type":"file","file":"Assessment.md","x":-2440,"y":-1340,"width":230,"height":500,"color":"6"},
+		{"id":"f5218ba536e23c08","type":"file","file":"Visit Assignment.md","x":-1760,"y":-1340,"width":240,"height":500,"color":"6"},
+		{"id":"5ef3d701e548ff83","type":"file","file":"Care Plan.md","x":-2120,"y":-1340,"width":240,"height":500,"color":"6"},
+		{"id":"843b432c28925b1f","type":"file","file":"Visit.md","x":-1380,"y":-1340,"width":240,"height":395,"color":"6"},
+		{"id":"8b6111e63a8496d6","type":"file","file":"EVV Event.md","x":-1460,"y":-780,"width":260,"height":440,"color":"6"},
+		{"id":"65a891bb7c54d0c8","type":"text","text":"## Workflow\n\n1. Create new [[Client]]\n2. Record Assessment\n- > [[ Needs Assessment]]\n- > [[Mental Capacity Assessment]]\n- > [[Risk Assessment]]\n- > [[Communication Needs]]\n1. Create care plan ->[[Care Plan]]\n2. Task Definition ->[[Care Task]]\n3. Create visit -> [[Visit]]\n4. Worker assigning -> [[Visit Assignment]]\n5. Execution\n- Check in -> [[EVV Event]]\n- Complete task\n- Add note ->[[Visit Note]]\n- Check out ->[[EVV Event]]","x":-2720,"y":-760,"width":840,"height":420,"color":"1"}
+	],
+	"edges":[
+		{"id":"e0a9b1043c846885","fromNode":"67448fde8ef18d28","fromSide":"right","toNode":"9579239488ac3658","toSide":"left"},
+		{"id":"3d2758dba4e8437a","fromNode":"9579239488ac3658","fromSide":"right","toNode":"5ef3d701e548ff83","toSide":"left"},
+		{"id":"1695e402fcc0cf43","fromNode":"5ef3d701e548ff83","fromSide":"right","toNode":"f5218ba536e23c08","toSide":"left"},
+		{"id":"ce854ca987ae4a72","fromNode":"843b432c28925b1f","fromSide":"bottom","toNode":"8b6111e63a8496d6","toSide":"right"},
+		{"id":"f9d9f9d7dd1a55aa","fromNode":"f5218ba536e23c08","fromSide":"right","toNode":"843b432c28925b1f","toSide":"left"}
+	]
+}
